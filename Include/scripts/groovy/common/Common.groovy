@@ -45,6 +45,8 @@ import io.cucumber.java.en.When
 
 
 class Common {
+	
+	//EXAMPLES
 
 	@Given("The Calculator page is loaded successfully")
 	def load_calculator_page() {
@@ -54,5 +56,14 @@ class Common {
 	@Then("I get the result {}")
 	def check_result(String result) {
 		WebUI.callTestCase(findTestCase('Test Cases/common/Check result'), [ ('result') : result ], FailureHandling.STOP_ON_FAILURE)
+	}
+	
+	// ATLAS PROJECT
+	
+	@Given("I launch the app")
+	def launchApp() {
+		WebUI.openBrowser(null)
+		WebUI.maximizeWindow()
+		WebUI.navigateToUrl(GlobalVariable.baseUrl)
 	}
 }

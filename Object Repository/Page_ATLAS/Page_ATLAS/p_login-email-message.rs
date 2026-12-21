@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_login-email-message</name>
+   <tag></tag>
+   <elementGuidId>2850a885-9268-4fe5-8e2e-774a72bf4754</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'login-email-message']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#login-email-message</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Enter your email, e.g. name@student.atlas.pt&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>fb99c851-a749-4e36-9526-523f6d9627bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>login-email-message</value>
+      <webElementGuid>91dc4f96-5f85-4374-8184-3d28b1b3fd3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>atlas-form-field__error</value>
+      <webElementGuid>7357f30c-1ca9-4fe7-a5f3-88e1f41f1006</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Enter your email, e.g. name@student.atlas.pt</value>
+      <webElementGuid>17a7a509-89f9-4c9b-a020-ee007b50d4f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2f3c17073739a2e09e6572fa0ac553dd</value>
+      <webElementGuid>5ae1f35c-0561-4663-a8a5-7c84dce802e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'login-email-message']</value>
+      <webElementGuid>f4f4245a-2c16-4468-8acb-655e6a4d5460</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'login-email-message']</value>
+      <webElementGuid>733775bc-c2aa-4811-98c3-959fc48b7fa9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[@id = 'login-email-message' and (text() = 'Enter your email, e.g. name@student.atlas.pt' or . = 'Enter your email, e.g. name@student.atlas.pt')]</value>
+      <webElementGuid>15e5dde4-458f-49a7-b29b-7910f78b8c4b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

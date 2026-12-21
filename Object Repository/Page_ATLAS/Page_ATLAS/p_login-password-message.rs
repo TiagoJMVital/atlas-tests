@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_login-password-message</name>
+   <tag></tag>
+   <elementGuidId>a025f6af-d5c5-41f1-8f4b-d0c26ba4cf28</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'login-password-message']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#login-password-message</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Enter your password&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>83b0c812-8cbe-4f9f-9280-d06710ff895e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>login-password-message</value>
+      <webElementGuid>8653321b-cb55-4d45-a2c6-e7b89193c09c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>atlas-form-field__error</value>
+      <webElementGuid>b0868112-6dc4-4e83-adac-65b26f453272</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Enter your password</value>
+      <webElementGuid>b3ef7b35-30a1-489b-8a0e-bebdfd62ca5a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7a335bf913e5f6db2bd31b84d83a181b</value>
+      <webElementGuid>b048a3b5-c722-4080-964a-14a331f5d946</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'login-password-message']</value>
+      <webElementGuid>6f31bdd0-6349-4490-93a4-05476ffe83f5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'login-password-message']</value>
+      <webElementGuid>9c55b7e7-5b42-44a0-aa38-2ba2629c33ef</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[@id = 'login-password-message' and (text() = 'Enter your password' or . = 'Enter your password')]</value>
+      <webElementGuid>b2079510-a64d-4cb7-b8af-119f6131c029</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

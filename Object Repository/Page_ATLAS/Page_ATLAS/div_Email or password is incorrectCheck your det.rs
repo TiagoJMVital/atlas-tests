@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Email or password is incorrectCheck your det</name>
+   <tag></tag>
+   <elementGuidId>0a62a9c4-ad98-4ad1-8407-133fa265ec60</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' atlas-banner ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.atlas-banner</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=alert</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>7b36912f-b9e9-4a2f-95d7-3e44c468b64b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>atlas-banner atlas-banner--danger auth-card__banner</value>
+      <webElementGuid>3e6b17b9-d936-4742-90ac-0826f7c3589f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>alert</value>
+      <webElementGuid>10036126-c6ff-48c6-ad81-d35b4ad63aa8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Email or password is incorrectCheck your details and try again.</value>
+      <webElementGuid>c0ca738c-6bc4-4d5c-8249-6a897a5eefcb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b935c3b95d13db3a9a2f762b1e840a20</value>
+      <webElementGuid>3c2d52ae-5039-4d26-a82e-322d0c6dbd4e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' atlas-banner ')]</value>
+      <webElementGuid>27b8ae54-ecf8-424d-8a67-428509349dd4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' atlas-banner ')]</value>
+      <webElementGuid>7258a9ca-2c24-4fbe-ab80-07a35e6a11d9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Email or password is incorrectCheck your details and try again.' or . = 'Email or password is incorrectCheck your details and try again.')]</value>
+      <webElementGuid>c1489b9f-337e-4f0c-ac6e-bd2b5805d60a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

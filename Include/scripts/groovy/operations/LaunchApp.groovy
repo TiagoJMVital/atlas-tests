@@ -46,13 +46,6 @@ import io.cucumber.java.en.When
 
 class LaunchApp {
 
-	@Given("I launch the app")
-	def launchApp() {
-		WebUI.openBrowser(null)
-		WebUI.maximizeWindow()
-		WebUI.navigateToUrl(GlobalVariable.baseUrl)
-	}
-
 	@Then("I see the app logo")
 	def verifyLogo() {
 		WebUI.assertElementPresent(findTestObject('Page_ATLAS/div_ATLASAcademic Portal'), 0)
