@@ -66,4 +66,14 @@ class Common {
 		WebUI.maximizeWindow()
 		WebUI.navigateToUrl(GlobalVariable.baseUrl)
 	}
+	
+	@And("I loggin as a student")
+	def I_loggin_as_a_student() {
+		WebUI.setText(findTestObject('Page_ATLAS/Page_ATLAS/input_namestudent.atlas.pt'), GlobalVariable.student_email)
+		WebUI.setText(findTestObject('Page_ATLAS/Page_ATLAS/input_Password _'), GlobalVariable.student_password)
+		
+		WebUI.click(findTestObject('Page_ATLAS/Page_ATLAS/button_Sign in'))
+		WebUI.waitForElementPresent(findTestObject('Page_ATLAS/Page_ATLAS/span_Student'), 10)
+	}
+	
 }
