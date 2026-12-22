@@ -13,6 +13,10 @@
          <key>CSS</key>
          <value>.auth-form__submit</value>
       </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'submit' and (text() = 'Sign in' or . = 'Sign in')]</value>
+      </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
    <smartLocatorCollection>
@@ -29,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>398187d6-01ae-4eb9-aa0f-8e568be84f81</webElementGuid>
+      <webElementGuid>70e5c30e-98ce-4fb8-93b5-eed460b77967</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +41,7 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>07e7e22c-330e-4318-9e20-e327f708cb82</webElementGuid>
+      <webElementGuid>8fe2433a-7ce4-49e7-ac37-0af9bff626f7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +49,7 @@
       <name>class</name>
       <type>Main</type>
       <value>atlas-button atlas-button--primary auth-form__submit</value>
-      <webElementGuid>94559143-4bbd-4b08-9592-498ca55ad5c2</webElementGuid>
+      <webElementGuid>14591918-e235-4331-a963-6e5a04ee8625</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -53,7 +57,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Sign in</value>
-      <webElementGuid>3974914c-182b-4430-acf4-f93ee05b78cf</webElementGuid>
+      <webElementGuid>6b4d55ab-c4c8-4c55-baa4-50655e4e4e8a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +65,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-941053efdf54137b9d31b5078568611e</value>
-      <webElementGuid>920e51f8-1aa4-4a3f-850e-39ebb47e9cf0</webElementGuid>
+      <webElementGuid>1273c275-0b54-4cc8-bcd3-1869abdc510b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +73,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' auth-form__submit ')]</value>
-      <webElementGuid>5ddc0c9c-8042-48d4-a4af-de5963ff1990</webElementGuid>
+      <webElementGuid>82072c95-dd04-454b-bca0-1b8812a31481</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +81,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' auth-form__submit ')]</value>
-      <webElementGuid>1147c40e-a7fd-4fb2-bda0-30bcfb813de1</webElementGuid>
+      <webElementGuid>1e808cb4-8361-4669-8dda-f34c1af2f132</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,6 +89,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'submit' and (text() = 'Sign in' or . = 'Sign in')]</value>
-      <webElementGuid>f9d32560-acc0-453e-9a41-6b7185292831</webElementGuid>
+      <webElementGuid>4cef7056-f080-4394-8a18-40c368d0f808</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
