@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>FR29 - View course units</description>
+   <name>ViewProfessorCourseUnits</name>
+   <tag>FR29</tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Diogo Santos</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Diogo Santos</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>c8786ebf-3806-4253-948f-6f360397ce94</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>c8786ebf-3806-4253-948f-6f360397ce94</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>48b4ca65-56b5-4fed-8191-dd3454568814</testCaseGuid>
+</TestCaseEntity>
