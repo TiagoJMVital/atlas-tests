@@ -76,4 +76,20 @@ class Common {
 		WebUI.waitForElementPresent(findTestObject('Page_ATLAS/Page_ATLAS/span_Student'), 10)
 	}
 	
+	@And("I loggin as a professor")
+	def I_loggin_as_a_professor() {
+		WebUI.setText(findTestObject('Page_ATLAS/Page_ATLAS/input_namestudent.atlas.pt'), GlobalVariable.professor_email)
+		WebUI.setText(findTestObject('Page_ATLAS/Page_ATLAS/input_Password _'), GlobalVariable.professor_password)
+		
+		WebUI.click(findTestObject('Page_ATLAS/Page_ATLAS/button_Sign in'))
+		WebUI.waitForElementPresent(findTestObject('Page_ATLAS/Page_ATLAS/span_Professor'), 10)
+	}
+	
+	@And("I open the menu {string}")
+	def I_open_the_menu(String label) {
+		def item = findTestObject('Page_ATLAS/Professor/a_menu_item', [('label') : label])
+		WebUI.waitForElementClickable(item, 10)
+		WebUI.click(item)
+	}
+	
 }
