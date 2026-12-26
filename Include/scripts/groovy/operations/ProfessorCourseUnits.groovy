@@ -27,4 +27,16 @@ class ProfessorCourseUnits {
 	def I_do_not_see_the_course_unit_in_the_list(String unit) {
 		assert WebUI.waitForElementNotPresent(findTestObject('Page_ATLAS/Professor/card_course_unit', [('unit') : unit]), 2) : "Course unit '${unit}' should not be in the list"
 	}
+
+	@And("I do not see any course unit in the list")
+	def I_do_not_see_any_course_unit_in_the_list() {
+		assert WebUI.waitForElementNotPresent(findTestObject('Page_ATLAS/Professor/h2_assigned_course_units'), 2) : 'There should be no list of course units'
+	}
+
+	@And("the course unit {string} has {int} enrolled students")
+	def the_course_unit_has_enrolled_students(String unit, Integer total) {
+		def cell = findTestObject('Page_ATLAS/Professor/strong_course_unit_card_value', [('unit') : unit, ('field') : 'Enrolled students'])
+		WebUI.waitForElementVisible(cell, TIMEOUT)
+		assert WebUI.getText(cell) == total.toString()
+	}
 }
