@@ -31,3 +31,16 @@ Feature: Professor's schedule (FR31)
     When I open the menu "My schedule"
     Then I see the page "My schedule"
     And I see the message "No classes are scheduled."
+
+  #The two course units are in different degrees, so the administrator can give them the same hour.
+  #The new class stays in the database and is used again if the test is repeated.
+  Scenario: Professor sees two classes that overlap
+    Given I launch the app
+    And I loggin as the administrator "Marta Ribeiro"
+    And I create a class of "Introduction to Programming" on "Tuesday" at "09:00" in room "B1.01"
+    And I launch the app
+    And I loggin as the professor "Sofia Marques"
+    When I open the menu "My schedule"
+    Then I see a class of "Software Engineering Laboratory" on "Tuesday" at "09:00" in room "A1.02"
+    And I see a class of "Introduction to Programming" on "Tuesday" at "09:00" in room "B1.01"
+    And the classes of "Software Engineering Laboratory" and "Introduction to Programming" on "Tuesday" at "09:00" are side by side
