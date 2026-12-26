@@ -19,15 +19,32 @@ class ProfessorCourseUnitDetails {
 		WebUI.click(link)
 	}
 
+	private static information(String field) {
+		return findTestObject('Page_ATLAS/Professor/strong_course_unit_information', [('field') : field])
+	}
+
 	@Then("I see {string} with the value {string} in the course unit information")
 	def I_see_the_course_unit_information_value(String field, String value) {
-		def cell = findTestObject('Page_ATLAS/Professor/strong_course_unit_information', [('field') : field])
-		WebUI.waitForElementVisible(cell, TIMEOUT)
-		assert WebUI.getText(cell) == value
+		WebUI.waitForElementVisible(information(field), TIMEOUT)
+		assert WebUI.getText(information(field)) == value
+	}
+
+	@And("I do not see the course unit information")
+	def I_do_not_see_the_course_unit_information() {
+		assert WebUI.waitForElementNotPresent(information('Course unit'), 2) : 'The course unit information should not be shown'
+	}
+
+	private static studentRow(String student) {
+		return findTestObject('Page_ATLAS/Professor/tr_enrolled_student', [('student') : student])
 	}
 
 	@And("I see the enrolled student {string}")
 	def I_see_the_enrolled_student(String student) {
-		assert WebUI.waitForElementVisible(findTestObject('Page_ATLAS/Professor/tr_enrolled_student', [('student') : student]), TIMEOUT) : "Student '${student}' is not in the enrolled students table"
+		assert WebUI.waitForElementVisible(studentRow(student), TIMEOUT) : "Student '${student}' is not in the enrolled students table"
+	}
+
+	@And("I do not see the enrolled student {string}")
+	def I_do_not_see_the_enrolled_student(String student) {
+		assert WebUI.waitForElementNotPresent(studentRow(student), 2) : "Student '${student}' should not be in the enrolled students table"
 	}
 }
