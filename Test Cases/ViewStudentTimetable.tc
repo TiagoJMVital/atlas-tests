@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>FR20: Verify that a student can view their weekly timetable, including weekdays and scheduled course units, and dynamically validate scheduled courses against the student's enrolled course units.</description>
+   <name>ViewStudentTimetable</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Marjan Eghbali</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Marjan Eghbali</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>f13855f8-f1b8-4c60-b818-f80de8bdea99</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>f13855f8-f1b8-4c60-b818-f80de8bdea99</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>88b3a073-c0bf-4e6c-9cfe-1a12e06b84b9</testCaseGuid>
+</TestCaseEntity>
