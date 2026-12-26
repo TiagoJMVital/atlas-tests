@@ -7,6 +7,8 @@ import io.cucumber.java.en.And
 import io.cucumber.java.en.Then
 import io.cucumber.java.en.When
 
+import org.openqa.selenium.Keys
+
 // FR34 - Fill evaluation grade sheet
 class FillEvaluationGradeSheet {
 
@@ -21,11 +23,11 @@ class FillEvaluationGradeSheet {
 		assert WebUI.waitForElementVisible(gradeInput(evaluation, student), TIMEOUT) : "Student '${student}' is not in the grade sheet"
 	}
 
-	@When("I enter the grade {string} for {string} in {string}")
-	def I_enter_the_grade(String grade, String student, String evaluation) {
+	@When("I clear the grade of {string} in {string}")
+	def I_clear_the_grade(String student, String evaluation) {
 		def input = gradeInput(evaluation, student)
 		WebUI.waitForElementVisible(input, TIMEOUT)
-		WebUI.setText(input, grade)
+		WebUI.sendKeys(input, Keys.chord(Keys.CONTROL, 'a') + Keys.BACK_SPACE)
 	}
 
 	@And("I see the grade error {string} for {string} in {string}")
@@ -42,8 +44,10 @@ class FillEvaluationGradeSheet {
 		assert new BigDecimal(WebUI.getAttribute(input, 'value')) == new BigDecimal(grade)
 	}
 
-	@And("I reload the page")
-	def I_reload_the_page() {
-		WebUI.refresh()
+	@Then("the grade of {string} in {string} is empty")
+	def the_grade_is_empty(String student, String evaluation) {
+		def input = gradeInput(evaluation, student)
+		WebUI.waitForElementVisible(input, TIMEOUT)
+		assert WebUI.getAttribute(input, 'value') == ''
 	}
 }
