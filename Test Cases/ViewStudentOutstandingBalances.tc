@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>FR24: Verify that a student can access the Payments page and view the Outstanding balances table, including the Description column, independently of the number of records, payment amounts, due dates, and payment statuses.</description>
+   <name>ViewStudentOutstandingBalances</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Marjan Eghbali</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Marjan Eghbali</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>f13855f8-f1b8-4c60-b818-f80de8bdea99</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>f13855f8-f1b8-4c60-b818-f80de8bdea99</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6c07eed2-4505-49a9-ab6f-4be38ca225f6</testCaseGuid>
+</TestCaseEntity>
