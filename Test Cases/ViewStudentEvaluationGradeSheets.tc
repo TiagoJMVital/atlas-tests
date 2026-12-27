@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description></description>
+   <description>FR18: Verify that a student can view published evaluation grade sheets for their enrolled course units, with dynamic validation of available grade sheets and their evaluation details.</description>
    <name>ViewStudentEvaluationGradeSheets</name>
    <tag></tag>
    <integratedEntity>
@@ -27,5 +27,5 @@
    </integratedEntity>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>88a6378c-5198-4e17-986b-07e53f55f222</testCaseGuid>
+   <testCaseGuid>b24aa676-70f0-4ec6-a995-63480a81ba50</testCaseGuid>
 </TestCaseEntity>
