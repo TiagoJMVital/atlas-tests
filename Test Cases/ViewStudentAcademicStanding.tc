@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description>FR_test_17 - Verify that a student can access the Academic record page and view the academic standing page heading using BDD.</description>
+   <description>FR17: Verify that a student can view their academic standing, including the current academic year, current average, completed ECTS, and academic course records, with dynamic validation of course information.</description>
    <name>ViewStudentAcademicStanding</name>
    <tag></tag>
    <integratedEntity>
@@ -27,5 +27,5 @@
    </integratedEntity>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>b25403b3-49a4-48f5-a8f6-25b31dd1ff9d</testCaseGuid>
+   <testCaseGuid>a8bfd93e-f743-4611-a14a-1e58bdd6c1a4</testCaseGuid>
 </TestCaseEntity>

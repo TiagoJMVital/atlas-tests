@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>FR30 - Professor's course unit details</description>
+   <name>ProfessorCourseUnitDetails</name>
+   <tag>FR30</tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Diogo Santos</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Diogo Santos</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>c8786ebf-3806-4253-948f-6f360397ce94</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>c8786ebf-3806-4253-948f-6f360397ce94</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9c52e074-522e-4015-974c-1e7c99fd4457</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>FR18: Verify that a student can view published evaluation grade sheets for their enrolled course units, with dynamic validation of available grade sheets and their evaluation details.</description>
+   <name>ViewStudentEvaluationGradeSheets</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Marjan Eghbali</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Marjan Eghbali</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>f13855f8-f1b8-4c60-b818-f80de8bdea99</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>f13855f8-f1b8-4c60-b818-f80de8bdea99</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b24aa676-70f0-4ec6-a995-63480a81ba50</testCaseGuid>
+</TestCaseEntity>
