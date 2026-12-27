@@ -28,15 +28,23 @@ WebUI.click(findTestObject('Page_ATLAS/main_ATLASSign inUse your ATLAS email and
 
 WebUI.setEncryptedText(findTestObject('Page_ATLAS/input_Password _'), '6sM+U/Y5I78mmVEU4mthYLOjzeROEq33Ha31U7zB0Vo=')
 
+
 WebUI.click(findTestObject('Page_ATLAS/button_Sign in'))
 
-WebUI.click(findTestObject('Page_ATLAS/span_Course units'))
+WebUI.waitForElementVisible(findTestObject('Page_ATLAS/span_Course units'), 30)
 
+WebUI.waitForElementClickable(findTestObject('Page_ATLAS/span_Course units'), 30)
+
+WebUI.click(findTestObject('Page_ATLAS/span_Course units'))
 WebUI.click(findTestObject('Page_ATLAS/a_Open Security and Privacy'))
 
 WebUI.rightClick(findTestObject('Page_ATLAS/section_Course unit information'))
 
 WebUI.assertElementVisible(findTestObject('Page_ATLAS/section_Course unit information'), 0)
+
+WebUI.verifyTextPresent('Security and Privacy', false)
+
+WebUI.verifyTextPresent('Rui Almeida', false)
 
 WebUI.closeBrowser()
 
