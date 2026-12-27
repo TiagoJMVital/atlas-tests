@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>FR35 - Publish evaluation grade sheet. Reset the database before running it again.</description>
+   <name>PublishEvaluationGradeSheet</name>
+   <tag>FR35</tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Diogo Santos</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Diogo Santos</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>c8786ebf-3806-4253-948f-6f360397ce94</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>c8786ebf-3806-4253-948f-6f360397ce94</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e1c05994-b771-4d69-8988-2321145959c1</testCaseGuid>
+</TestCaseEntity>

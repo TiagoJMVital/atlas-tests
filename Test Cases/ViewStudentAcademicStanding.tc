@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>FR17: Verify that a student can view their academic standing, including the current academic year, current average, completed ECTS, and academic course records, with dynamic validation of course information.</description>
+   <name>ViewStudentAcademicStanding</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Marjan Eghbali</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Marjan Eghbali</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>f13855f8-f1b8-4c60-b818-f80de8bdea99</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>f13855f8-f1b8-4c60-b818-f80de8bdea99</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a8bfd93e-f743-4611-a14a-1e58bdd6c1a4</testCaseGuid>
+</TestCaseEntity>
