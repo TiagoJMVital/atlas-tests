@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ViewStudentOutstandingBalances 24</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Marjan Eghbali</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Marjan Eghbali</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>f13855f8-f1b8-4c60-b818-f80de8bdea99</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>f13855f8-f1b8-4c60-b818-f80de8bdea99</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f5686dc0-359e-42c9-9929-60fe11ba32f4</testCaseGuid>
+</TestCaseEntity>
