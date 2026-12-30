@@ -6,12 +6,12 @@
    <elementGuidId>e9168acf-fa5d-47fe-97d7-6431fed59115</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//*[@id = 'login-password']</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#login-password</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'login-password']</value>
       </entry>
       <entry>
          <key>BASIC</key>
@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>940a301e-6bbd-4c5e-a0ff-8b57053b58fb</webElementGuid>
+      <webElementGuid>f5df783c-6081-46a1-bcca-e4cd8cce53ea</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -41,7 +41,7 @@
       <name>autocomplete</name>
       <type>Main</type>
       <value>current-password</value>
-      <webElementGuid>44cefe4c-5251-4bac-96e2-b39373812719</webElementGuid>
+      <webElementGuid>2f06f8bd-e9b5-4581-b030-9c65feab0293</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -49,7 +49,7 @@
       <name>id</name>
       <type>Main</type>
       <value>login-password</value>
-      <webElementGuid>86f12ebc-5cd5-49d4-9eb4-5bf877ea5550</webElementGuid>
+      <webElementGuid>4a816571-3b5e-48d9-bd7d-b1999e74e478</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -57,7 +57,7 @@
       <name>aria-invalid</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>75c2e41e-3516-4d65-b5d0-18497479a418</webElementGuid>
+      <webElementGuid>57b33e77-3234-45d5-aae8-b498a82114da</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>class</name>
       <type>Main</type>
       <value>atlas-form-field__input  atlas-form-field__input--with-adornment</value>
-      <webElementGuid>f9fd53de-d594-4c17-867a-d335eaec587f</webElementGuid>
+      <webElementGuid>f9f86a3f-c15a-4a3d-915c-c658dd864621</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -73,7 +73,7 @@
       <name>type</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>01528d4a-aa08-4caf-9a5d-0e9574ca0e12</webElementGuid>
+      <webElementGuid>dbb8035f-dfad-4b1e-97bf-8ce26a9d29b2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -81,7 +81,7 @@
       <name>name</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>e941a79a-4b8e-43c1-82b3-2df77183f45b</webElementGuid>
+      <webElementGuid>cfcbc409-f65a-4c81-8ac1-04c712aa626a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-dc52f1c9ff778f7a987d766b012ac487</value>
-      <webElementGuid>7d698a03-c8a4-47ad-84df-b641af413702</webElementGuid>
+      <webElementGuid>5adaf93c-a4cd-4dfc-a732-06eaf0472be2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id = 'login-password']</value>
-      <webElementGuid>69205a2d-e336-49fe-939c-62a5f2aba5ed</webElementGuid>
+      <webElementGuid>32905047-aefe-4657-8310-5032d477d4f1</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@id = 'login-password']</value>
-      <webElementGuid>aa2af8e6-c7a1-4270-b2a8-20315e226167</webElementGuid>
+      <webElementGuid>890ee380-713b-4d77-800e-c30e95538c95</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -113,6 +113,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@id = 'login-password' and @type = 'password' and @name = 'password']</value>
-      <webElementGuid>bb047432-f28c-4976-b845-660ab84ad258</webElementGuid>
+      <webElementGuid>20f8ca7a-1437-4955-8393-45cb8c83cd4e</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

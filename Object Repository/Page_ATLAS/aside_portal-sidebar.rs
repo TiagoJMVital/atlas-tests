@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>aside_portal-sidebar</name>
+   <tag></tag>
+   <elementGuidId>df537f3c-4eb1-4ab4-adc4-aa197c865b49</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#portal-sidebar</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'portal-sidebar']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Main navigation&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>aside</value>
+      <webElementGuid>79128841-3af8-4ebe-9ec5-159b5e865943</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>portal-sidebar</value>
+      <webElementGuid>4e758f20-9583-4534-9e73-2f5aabb2d737</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>student-sidebar</value>
+      <webElementGuid>69a70ddb-f0a8-4621-8bf3-8ccbe225d682</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Main navigation</value>
+      <webElementGuid>410123b4-7125-477f-8014-e965c53d4f6b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>ATLASAcademic PortalOverviewDashboardAcademicDegrees &amp; applicationsCourse unitsTimetableEvaluationsAcademic recordServicesDocumentsPayments</value>
+      <webElementGuid>067541f6-e812-485a-adee-13212568b788</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8b550d75cf20ad8cf57791545ff447e9</value>
+      <webElementGuid>9c83d36d-26ed-435a-bae7-e54f75c974b6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'portal-sidebar']</value>
+      <webElementGuid>2d97fb93-1538-4915-b17f-63abe7b3b26a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'portal-sidebar']</value>
+      <webElementGuid>ec8353b8-d551-40e8-b25b-69e247f166d6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//aside[@id = 'portal-sidebar' and (text() = 'ATLASAcademic PortalOverviewDashboardAcademicDegrees &amp; applicationsCourse unitsTimetableEvaluationsAcademic recordServicesDocumentsPayments' or . = 'ATLASAcademic PortalOverviewDashboardAcademicDegrees &amp; applicationsCourse unitsTimetableEvaluationsAcademic recordServicesDocumentsPayments')]</value>
+      <webElementGuid>17b693c0-1439-42a3-9cfd-04c2790b7cf9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
