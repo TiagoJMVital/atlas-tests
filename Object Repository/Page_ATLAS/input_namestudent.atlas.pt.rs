@@ -6,12 +6,12 @@
    <elementGuidId>31643b51-0c41-4b67-b7cd-ac3658d75df9</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//*[@id = 'login-email']</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#login-email</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'login-email']</value>
       </entry>
       <entry>
          <key>BASIC</key>
@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>f6aa24d5-239d-439f-b270-a42ee23cccfe</webElementGuid>
+      <webElementGuid>77000277-f909-4ba0-aed6-fd1898200935</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -41,7 +41,7 @@
       <name>autocomplete</name>
       <type>Main</type>
       <value>username</value>
-      <webElementGuid>c0fa28fe-326d-4278-a383-2625b5c53d1d</webElementGuid>
+      <webElementGuid>7b53a7cd-55b9-4842-ba60-ccc294873ec7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,7 +49,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>255</value>
-      <webElementGuid>70863365-741b-410f-ba12-2c06cfa8584b</webElementGuid>
+      <webElementGuid>7f51ec6b-ca0c-40e0-ac11-ee56ba17914d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>name@student.atlas.pt</value>
-      <webElementGuid>5117c329-ab86-4c68-85e7-d095f81e262c</webElementGuid>
+      <webElementGuid>2e7e0500-dc89-49a7-89e0-0478680d8e88</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -65,7 +65,7 @@
       <name>id</name>
       <type>Main</type>
       <value>login-email</value>
-      <webElementGuid>5f4af1d0-3703-42ff-b8f7-7fe7296d1331</webElementGuid>
+      <webElementGuid>5ec1f3af-4ac8-4857-b4de-3fbd472899a1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>aria-invalid</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>6a71cfd6-57f7-4947-8b90-a0b2b5fe13f7</webElementGuid>
+      <webElementGuid>7ee5ce45-3d86-4373-ae77-f6d7aa72cca1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>class</name>
       <type>Main</type>
       <value>atlas-form-field__input  </value>
-      <webElementGuid>0b733e49-f8d6-47d6-84fc-665e537280fa</webElementGuid>
+      <webElementGuid>a9febc75-f781-4835-8a7b-71d51cc7dbdc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -89,7 +89,7 @@
       <name>type</name>
       <type>Main</type>
       <value>email</value>
-      <webElementGuid>625f365b-d126-4315-8325-d009ef017af0</webElementGuid>
+      <webElementGuid>5886ffc5-1890-4208-aad5-bc7be9b067d6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -97,7 +97,7 @@
       <name>name</name>
       <type>Main</type>
       <value>email</value>
-      <webElementGuid>e748d150-8f9c-473e-8a08-05bbd18a4f6b</webElementGuid>
+      <webElementGuid>3d48a67e-89e4-48c2-b7c3-a58689b3a6ca</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-34885fa1b8418dd774fa963e42cc6ba7</value>
-      <webElementGuid>c35c5211-7b63-4535-bdb3-ec04af464d34</webElementGuid>
+      <webElementGuid>26ddf4b3-1e63-4e1e-b11d-31297b3c339c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -113,7 +113,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id = 'login-email']</value>
-      <webElementGuid>2836baf2-f4da-41df-a805-f5970a6c06f8</webElementGuid>
+      <webElementGuid>5d2d42be-9df9-406b-9180-b28de95d6002</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -121,7 +121,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@id = 'login-email']</value>
-      <webElementGuid>607a04d3-4548-4277-a1f9-a579765d9f98</webElementGuid>
+      <webElementGuid>fe5166fd-fb22-46da-8fe2-6465c52c5a37</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -129,6 +129,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@placeholder = 'name@student.atlas.pt' and @id = 'login-email' and @type = 'email' and @name = 'email']</value>
-      <webElementGuid>53780777-f8ab-42ec-a5ec-b59abf4ffaa8</webElementGuid>
+      <webElementGuid>b41a1d56-5ab0-4740-9520-41bd65f8f457</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
