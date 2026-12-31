@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>f5df783c-6081-46a1-bcca-e4cd8cce53ea</webElementGuid>
+      <webElementGuid>28337dda-46b6-4cb4-9b11-df58aff77cdf</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -41,7 +41,7 @@
       <name>autocomplete</name>
       <type>Main</type>
       <value>current-password</value>
-      <webElementGuid>2f06f8bd-e9b5-4581-b030-9c65feab0293</webElementGuid>
+      <webElementGuid>3105c2de-73b4-4945-9444-0a0641c5ce9d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -49,7 +49,7 @@
       <name>id</name>
       <type>Main</type>
       <value>login-password</value>
-      <webElementGuid>4a816571-3b5e-48d9-bd7d-b1999e74e478</webElementGuid>
+      <webElementGuid>e892efd0-a14c-44cb-a6c3-3b4fb394f298</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -57,7 +57,7 @@
       <name>aria-invalid</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>57b33e77-3234-45d5-aae8-b498a82114da</webElementGuid>
+      <webElementGuid>63a80eb4-a8d9-489b-bdc6-be6ea38d7764</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>class</name>
       <type>Main</type>
       <value>atlas-form-field__input  atlas-form-field__input--with-adornment</value>
-      <webElementGuid>f9f86a3f-c15a-4a3d-915c-c658dd864621</webElementGuid>
+      <webElementGuid>0304c687-70de-4732-9a18-2e423c3055c4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -73,7 +73,7 @@
       <name>type</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>dbb8035f-dfad-4b1e-97bf-8ce26a9d29b2</webElementGuid>
+      <webElementGuid>38e9f403-1698-4ca6-bbfa-090ece485846</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -81,7 +81,7 @@
       <name>name</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>cfcbc409-f65a-4c81-8ac1-04c712aa626a</webElementGuid>
+      <webElementGuid>43f88a5f-2429-4e3a-afcb-c5c496c5becb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-dc52f1c9ff778f7a987d766b012ac487</value>
-      <webElementGuid>5adaf93c-a4cd-4dfc-a732-06eaf0472be2</webElementGuid>
+      <webElementGuid>39d66779-e43c-4ed9-9ef5-077dedfeae2e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id = 'login-password']</value>
-      <webElementGuid>32905047-aefe-4657-8310-5032d477d4f1</webElementGuid>
+      <webElementGuid>bac49502-fd66-42e9-87fa-eee311f552d5</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@id = 'login-password']</value>
-      <webElementGuid>890ee380-713b-4d77-800e-c30e95538c95</webElementGuid>
+      <webElementGuid>254b4760-0e7d-43b9-a5ba-798065458824</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -113,6 +113,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@id = 'login-password' and @type = 'password' and @name = 'password']</value>
-      <webElementGuid>20f8ca7a-1437-4955-8393-45cb8c83cd4e</webElementGuid>
+      <webElementGuid>a0f3b91d-a706-4e03-ba9c-9067ad8fa768</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
